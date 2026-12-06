@@ -1,6 +1,7 @@
 # Week 2 Progress
 
 **Dates:** 02/12/2026 - 09/12/2026
+
 **Milestone:** Week 2 - Docker & Bash (all issues closed)
 
 ## Done
@@ -14,15 +15,15 @@
 
 ## Tests I ran
 - `start.sh` and `stop.sh` two times in a row, no errors.
-- Write a row, execute stop and start, row is still there.
+- Wrote a row, ran stop and start, the row was still there.
 - Made a mistake in `DB_HOST` deliberately: `start.sh` failed, removed partially started `sis-app` but left `sis-db`.
-- Downloaded the image from Docker Hub and run `sis --version`.
+- Downloaded the image from Docker Hub and ran `sis --version`.
 
-## Problem and how it was resolved
+## Problems and how they were resolved
 - PostgreSQL 18+ changed its data directory, therefore mounting the volume to `/var/lib/postgresql`. (#17)
-- `pg_isready` responded "ready" on the very first init. `-h 127.0.0.1` (TCP) solved the problem.
-- Docker Desktop assigns an image ID to every build, thus comparing image IDs did not work. `sis-app` contains no data and is always built anew on startup.
-- After a reboot there were complaints in the database log about the database not being properly shut down. `stop.sh` now shuts down `sis-db` using `docker stop -t 30` properly.
+- `pg_isready` responded "ready" during the very first init. `-h 127.0.0.1` (TCP) solved the problem.
+- Docker Desktop assigns a new image ID to every build, thus comparing image IDs did not work. `sis-app` contains no data, so it is recreated on every start.
+- After a reboot there were complaints in the database log about the database not being properly shut down. `stop.sh` now shuts down `sis-db` properly using `docker stop -t 30`.
 
 ## Next week (Week 3)
 - libpqxx, connecting to the database and `sis init`
