@@ -10,5 +10,6 @@ Student Information System: This is a C++ console application, which keeps data 
 ## Progress notes
 - [[Week 1 Progress]]
 - [[Week 2 Progress]]
+- [[Week 3 Progress]]
 - [[Architecture]]
 - [[Troubleshooting]]
