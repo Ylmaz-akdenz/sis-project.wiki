@@ -4,8 +4,9 @@ Student Information System: This is a C++ console application, which keeps data 
 
 ## Links
 - GitHub repository: https://github.com/Ylmaz-akdenz/sis-project
-- Project board: https://github.com/Ylmaz-akdenz/sis-project/projects 
+- Project board: https://github.com/Ylmaz-akdenz/sis-project/projects
 - Docker Hub: https://hub.docker.com/r/fbu230304015/sis-project-app
+- Latest release: https://github.com/Ylmaz-akdenz/sis-project/releases/tag/v1.0
 
 ## Progress notes
 - [[Week 1 Progress]]
